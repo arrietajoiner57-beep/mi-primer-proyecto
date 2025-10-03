@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - Tu Nombre</title>
+  <style>
+    
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e5ddd5;
+  color: #333;
+}
+
+header {
+  background: #075E54;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1rem;
+}
+
+#btnDarkMode {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: white;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #128C7E;
+  padding: 10px;
+  gap: 10px;
+}
+
+.menu button {
+  background: #25D366;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu button:hover {
+  background: #20ba5e;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 15px;
+}
+
+.bubble {
+  padding: 15px;
+  border-radius: 15px;
+  margin: 10px 0;
+  max-width: 80%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.left {
+  background: white;
+  align-self: flex-start;
+}
+
+.right {
+  background: #dcf8c6;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.skills span {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.oculto {
+  display: none;
+}
+
+footer {
+  background: #075E54;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+body.dark {
+  background: #0d1418;
+  color: #f0f0f0;
+}
+
+body.dark header {
+  background: #202c33;
+}
+
+body.dark .menu {
+  background: #111b21;
+}
+
+body.dark .menu button {
+  background: #25D366;
+}
+
+body.dark .left {
+  background: #202c33;
+  color: #f0f0f0;
+}
+
+body.dark .right {
+  background: #056162;
+  color: #f0f0f0;
+}
+
+body.dark footer {
+  background: #202c33;
+}
+
+@media (max-width: 768px) {
+  .bubble {
+    max-width: 100%;
+  }
+
+  .menu {
+    flex-direction: column;
+  }
+
+  .menu button {
+    width: 100%;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mi proyecto </h1>
+
+    <button id="btnDarkMode">Modo oscuro</button>
+  </header>
+
+  <nav class="menu">
+    <button onclick="mostrarSeccion('perfil')"> Perfil</button>
+    <button onclick="mostrarSeccion('experiencia')"> Experiencia</button>
+    <button onclick="mostrarSeccion('educacion')"> Educación</button>
+    <button onclick="mostrarSeccion('habilidades')"> Habilidades</button>
+    <button onclick="mostrarSeccion('contacto')"> Contacto</button>
+  </nav>
+
+  <div class="container">
+    <section id="perfil" class="contenido">
+      <div class="bubble left">
+        <h2>Perfil</h2>
+        <p>Mi nombre es Joiner David Arrieta Sequeda tengo 18 años de edad, soy un apasionado con el mundo de la tecnologia y la programacion, responsabe en lo que hago y capacitado para aprender todo lo nuevo que sale ala luz dia tras dias muchas gracias.</p>
+      </div>
+    </section>
+
+    <section id="experiencia" class="contenido oculto">
+      <div class="bubble right">
+        <h2>Experiencia</h2>
+        <ul>
+          <li><b>Empresa EXODO</b></li>
+        <li><b>cargo</b>- operador logistico</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="educacion" class="contenido oculto">
+      <div class="bubble left">
+        <h2>Educación</h2>
+        <ul>
+          <li><b>Institucion Educativa Distrital la Luz</b> – primaria-bachiller (2012 - 2024)</li>
+          <li><b>Sena</b> –Tecnico - Integracion de Operaciones Losgisticas(2022 - 2022)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="habilidades" class="contenido oculto">
+      <div class="bubble right skills">
+        <h2>Habilidades</h2>
+       <p>tengo habilidad para adactarme rapido al ambiente de trabajo, para liderar un grupo y la capacidad para interatuar con con los compañeros de trabajo. </p>
+      </div>
+    </section>
+
+    <section id="contacto" class="contenido oculto">
+      <div class="bubble left">
+        <h2>Contacto</h2>
+        <p>Email: arrietajoiner57@gmail.com</p>
+        <p>Teléfono: +57 301 295 8863</p>
+        <p>Instagran: <a href="https://www.instagram.com/joinerarrieta/">Mi instagram</a></p>
+
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p></p>
+  </footer>
+  <script>
+    const btnDarkMode = document.getElementById("btnDarkMode");
+btnDarkMode.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+});
+
+function mostrarSeccion(id) {
+  document.querySelectorAll(".contenido").forEach(sec => {
+    sec.classList.add("oculto");
+  });
+  document.getElementById(id).classList.remove("oculto");
+}
+
+  </script>
+</body>
+</html>
